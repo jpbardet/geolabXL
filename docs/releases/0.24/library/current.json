@@ -1,0 +1,7 @@
+{
+  "version": "0.24",
+  "library": "releases/0.24/library.txt",
+  "sha256": "29edc4931fca6d66ab67736650fa3cdc6df56c686d5c9f201d466e25bb60fc8d",
+  "published": "2026-11-28",
+  "status": "published on the owner's authorization; native Excel release validation pending"
+}
